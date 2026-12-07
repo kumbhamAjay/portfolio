@@ -29,14 +29,14 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Kumbham Ajay | Software Engineer – Frontend",
+    default: "Kumbham Ajay | Software Engineer – Frontend & Node.js",
     template: "%s | Kumbham Ajay",
   },
   description:
-    "Software Engineer specialising in React.js, Next.js, and TypeScript — building scalable, accessible, and high-performance web applications.",
+    "Software Engineer specialising in React.js, Next.js, and TypeScript — building scalable, accessible, and high-performance web applications, with backend work in Node.js and PostgreSQL.",
   keywords: [
     "Frontend Developer", "React", "Next.js", "TypeScript",
-    "GraphQL", "Tailwind CSS", "Web Development", "Kumbham Ajay",
+    "GraphQL", "Node.js", "PostgreSQL", "Tailwind CSS", "Web Development", "Kumbham Ajay",
   ],
   authors: [{ name: "Kumbham Ajay" }],
   creator: "Kumbham Ajay",
@@ -47,19 +47,19 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://kumbhamajay.dev",
-    title: "Kumbham Ajay | Software Engineer – Frontend",
+    title: "Kumbham Ajay | Software Engineer – Frontend & Node.js",
     description:
       "Building scalable, high-performance web applications with React.js, Next.js, and TypeScript.",
     siteName: "Kumbham Ajay",
     images: [{
       url: "/images/og-image.jpg",
       width: 1200, height: 630,
-      alt: "Kumbham Ajay — Software Engineer, Frontend",
+      alt: "Kumbham Ajay — Software Engineer, Frontend & Node.js",
     }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kumbham Ajay | Software Engineer – Frontend",
+    title: "Kumbham Ajay | Software Engineer – Frontend & Node.js",
     description:
       "Building scalable, high-performance web applications with React.js, Next.js, and TypeScript.",
     images: ["/images/og-image.jpg"],

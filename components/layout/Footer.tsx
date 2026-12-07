@@ -29,7 +29,7 @@ export function Footer() {
           {/* Statement */}
           <div className="lg:col-span-5">
             <p className="text-ink-600 dark:text-ink-300 leading-relaxed text-pretty max-w-sm mb-6">
-              Frontend engineer building accessible, performant web applications.
+              Frontend-focused engineer building accessible, performant web apps, with Node.js and PostgreSQL on the backend.
               Currently open to new work.
             </p>
             <a

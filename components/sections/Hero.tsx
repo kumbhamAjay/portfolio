@@ -183,7 +183,7 @@ export function Hero() {
 
               {/* Location plate */}
               <motion.div
-                className="absolute -bottom-5 -left-5 liquid-glass rounded-2xl px-4 py-3"
+                className="absolute -bottom-5 -left-5 liquid-glass glossy rounded-2xl px-4 py-3"
                 initial={{ opacity: 0, x: -16 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.8, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}

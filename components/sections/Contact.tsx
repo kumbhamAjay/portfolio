@@ -135,7 +135,7 @@ export function Contact() {
           <div className="lg:col-span-5">
             <Reveal y={24}>
               <p className="text-lg text-ink-600 dark:text-ink-300 leading-relaxed text-pretty mb-10 sm:mb-12 max-w-measure">
-                I&apos;m open to frontend engineering roles, freelance builds and
+                I&apos;m open to frontend and full-stack roles, freelance builds and
                 the occasional interesting problem. Tell me what you&apos;re
                 working on and I&apos;ll reply within a day or two.
               </p>

@@ -101,6 +101,19 @@
       0 2px  6px  rgba(0, 0, 0, 0.22);
   }
 
+  /* Glossy variant: denser fill + top specular shine, for badges over photos */
+  .liquid-glass.glossy {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0) 50%),
+      linear-gradient(175deg, rgba(255, 255, 255, 0.92) 0%, rgba(245, 243, 238, 0.85) 100%);
+  }
+
+  .dark .liquid-glass.glossy {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 50%),
+      linear-gradient(175deg, rgba(40, 38, 34, 0.92) 0%, rgba(13, 12, 10, 0.9) 100%);
+  }
+
   /* ═══════════════════════════════════════════════════════════
      PANEL — surface-level cards. Warm, near-opaque, hairline edge.
   ═══════════════════════════════════════════════════════════ */

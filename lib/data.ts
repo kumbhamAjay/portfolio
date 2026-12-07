@@ -24,9 +24,9 @@ import type { Project } from "@/types";
 
 export const siteConfig = {
   name: "Kumbham Ajay",
-  title: "Software Engineer – Frontend",
+  title: "Software Engineer – Frontend & Node.js",
   description:
-    "Building scalable, high-performance web applications with React.js, Next.js, and TypeScript — with a deep focus on accessibility, performance, and clean architecture.",
+    "Building scalable, high-performance web applications with React.js, Next.js, and TypeScript, plus Node.js and PostgreSQL on the backend — with a deep focus on accessibility, performance, and clean architecture.",
   email: "kumbhamajay340@gmail.com",
   location: "Hyderabad, Telangana, India",
   ogImage: "/images/og-image.jpg",
@@ -98,6 +98,7 @@ export const skills = [
   { name: "Redux Toolkit",        category: "backend" as const, proficiency: 85 },
   { name: "Context API",          category: "backend" as const, proficiency: 90 },
   { name: "Node.js",              category: "backend" as const, proficiency: 70 },
+  { name: "PostgreSQL",           category: "backend" as const, proficiency: 65 },
 
   // Testing & Tools
   { name: "Jest",                    category: "tools" as const, proficiency: 85 },

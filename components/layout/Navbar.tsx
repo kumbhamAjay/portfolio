@@ -60,10 +60,15 @@ export function Navbar() {
       className="fixed inset-x-0 top-0 z-50 flex justify-center pt-4 px-4 pointer-events-none"
       role="banner"
     >
+      {/* Blur strip so scrolled content softens under the floating pill */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-x-0 top-0 h-24 backdrop-blur-md bg-gradient-to-b from-white/70 to-transparent dark:from-black/60 [mask-image:linear-gradient(to_bottom,black_55%,transparent)]"
+      />
       <div className="w-full max-w-3xl pointer-events-auto relative">
         <motion.nav
           aria-label="Main navigation"
-          className="liquid-glass rounded-full flex items-center justify-between pl-5 pr-2 h-14 gap-2"
+          className="liquid-glass glossy rounded-full flex items-center justify-between pl-5 pr-2 h-14 gap-2"
           initial={{ y: -28, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
@@ -176,7 +181,7 @@ export function Navbar() {
           {open && (
             <motion.div
               id="mobile-menu"
-              className="absolute top-full left-0 right-0 mt-2 liquid-glass rounded-3xl overflow-hidden"
+              className="absolute top-full left-0 right-0 mt-2 liquid-glass glossy rounded-3xl overflow-hidden"
               initial={{ opacity: 0, y: -10, scale: 0.98 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -10, scale: 0.98 }}
