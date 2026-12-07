@@ -34,7 +34,7 @@ A modern, accessible, and performant portfolio website built with Next.js 16, Ty
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/portfolio.git
+git clone https://github.com/kumbhamAjay/portfolio.git
 
 # Navigate to project directory
 cd portfolio

@@ -1,8 +1,6 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "framer-motion";
-import { siteConfig } from "@/lib/data";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/ui/Reveal";
 
@@ -82,32 +80,6 @@ export function About() {
               </div>
             </Reveal>
 
-            {/* Portrait — offset, captioned, editorial rather than avatar */}
-            <motion.figure
-              className="mt-10 sm:mt-12 relative"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-            >
-              <div className="relative aspect-[5/4] rounded-2xl overflow-hidden panel !p-0 max-w-sm">
-                <Image
-                  src="/images/profile.JPG"
-                  alt={`${siteConfig.name} — portrait`}
-                  fill
-                  sizes="(max-width: 1024px) 90vw, 384px"
-                  className="object-cover object-top"
-                />
-                <div
-                  className="absolute inset-0 pointer-events-none mix-blend-soft-light"
-                  style={{ background: "linear-gradient(150deg, rgba(184,164,124,0.30), rgba(13,12,10,0.20))" }}
-                  aria-hidden="true"
-                />
-              </div>
-              <figcaption className="mt-3 font-mono text-label uppercase text-ink-400 dark:text-ink-500">
-                {siteConfig.name} — {siteConfig.location}
-              </figcaption>
-            </motion.figure>
           </div>
 
           {/* ══ Right: practice list ══ */}

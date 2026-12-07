@@ -59,7 +59,7 @@ export function Hero() {
                 </span>
               </Reveal>
               <Reveal mode="mount" y={72} delay={0.14}>
-                <span className="block text-display-sm sm:text-display lg:text-display-lg italic text-ink-700 dark:text-ink-300">
+                <span className="block text-display-sm sm:text-display lg:text-display-lg italic text-champagne pr-[0.1em] pb-[0.2em] -mb-[0.2em]">
                   Ajay
                 </span>
               </Reveal>
@@ -153,7 +153,7 @@ export function Hero() {
               />
 
               {/* Portrait frame — rounded rectangle reads editorial, not avatar */}
-              <div className="relative aspect-[4/5] rounded-[1.75rem] overflow-hidden panel !p-0">
+              <div className="relative aspect-[4/5] rounded-[1.75rem] overflow-hidden panel gold-edge !p-0">
                 <Image
                   src="/images/profile.JPG"
                   alt={`${siteConfig.name} — portrait`}

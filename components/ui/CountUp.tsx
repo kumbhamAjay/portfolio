@@ -28,8 +28,14 @@ export function CountUp({
   const start = mode === "mount" || inView;
 
   useEffect(() => {
-    // Reduced-motion skips the ramp; render shows the final figure directly.
-    if (!start || reduced) return;
+    if (!start) return;
+    // Reduced-motion skips the ramp. Set it here, not during render, so the
+    // first client render matches the server's "0" and hydration holds.
+    if (reduced) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setShown(value.toFixed(decimals));
+      return;
+    }
 
     const controls = animate(0, value, {
       duration: 1.5,
@@ -43,7 +49,7 @@ export function CountUp({
 
   return (
     <span ref={ref} className={className}>
-      {start && reduced ? value.toFixed(decimals) : shown}
+      {shown}
       {suffix}
     </span>
   );

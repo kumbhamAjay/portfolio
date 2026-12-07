@@ -22,6 +22,11 @@ function ProjectRow({ project, index }: { project: (typeof projects)[0]; index: 
         className="absolute -inset-x-6 inset-y-0 -z-10 rounded-2xl bg-accent/0 transition-colors duration-700 ease-out-expo group-hover:bg-accent/[0.055]"
         aria-hidden="true"
       />
+      {/* Champagne rule that draws across the top border on hover */}
+      <span
+        className="absolute -top-px left-0 h-px w-full origin-left scale-x-0 bg-gradient-to-r from-accent via-accent/60 to-transparent transition-transform duration-700 ease-out-expo group-hover:scale-x-100"
+        aria-hidden="true"
+      />
 
       <div className="grid lg:grid-cols-12 gap-6 lg:gap-12 items-start">
         {/* Index */}
@@ -34,7 +39,7 @@ function ProjectRow({ project, index }: { project: (typeof projects)[0]; index: 
         {/* Title + meta */}
         <div className="lg:col-span-5">
           <div className="flex items-start gap-3 mb-3">
-            <h3 className="font-display text-3xl lg:text-[2.5rem] lg:leading-[1.06] text-ink-950 dark:text-ink-50">
+            <h3 className="font-display text-3xl lg:text-[2.5rem] lg:leading-[1.06] text-ink-950 dark:text-ink-50 transition-transform duration-700 ease-out-expo group-hover:translate-x-1.5">
               {project.title}
             </h3>
             {project.featured && (

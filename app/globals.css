@@ -180,6 +180,9 @@
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10);
   }
 
+  .chip { transition: border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+  .chip:hover, .dark .chip:hover { border-color: rgba(184, 164, 124, 0.45); }
+
   /* ═══════════════════════════════════════════════════════════
      INK BUTTON — solid ink in light, paper in dark. Top-half shine.
   ═══════════════════════════════════════════════════════════ */
@@ -221,6 +224,52 @@
   }
   .dark .btn-ink::before {
     background: linear-gradient(to bottom, rgba(255,255,255,0.55), transparent);
+  }
+
+  /* Sheen — a diagonal light streak that crosses the button on hover */
+  .btn-ink::after {
+    content: "";
+    position: absolute;
+    top: 0; bottom: 0; left: -60%;
+    width: 45%;
+    background: linear-gradient(105deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+    transform: skewX(-18deg) translateX(0);
+    transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+  }
+  .btn-ink:hover::after { transform: skewX(-18deg) translateX(420%); }
+  .dark .btn-ink::after {
+    background: linear-gradient(105deg, transparent, rgba(184, 164, 124, 0.35), transparent);
+  }
+
+  /* ═══════════════════════════════════════════════════════════
+     CHAMPAGNE TEXT — metallic gradient for a single word of emphasis
+  ═══════════════════════════════════════════════════════════ */
+  .text-champagne {
+    background: linear-gradient(100deg, #6B5D42 0%, #B8A47C 45%, #8F7E5C 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .dark .text-champagne {
+    background-image: linear-gradient(100deg, #D9CBAA 0%, #B8A47C 50%, #EDE3CC 100%);
+  }
+
+  /* ═══════════════════════════════════════════════════════════
+     GOLD EDGE — 1px champagne gradient border via mask
+  ═══════════════════════════════════════════════════════════ */
+  .gold-edge::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background: linear-gradient(150deg, rgba(184, 164, 124, 0.85), rgba(184, 164, 124, 0.05) 45%, rgba(184, 164, 124, 0.55));
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    z-index: 2;
   }
 
   /* ═══════════════════════════════════════════════════════════
