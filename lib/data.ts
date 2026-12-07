@@ -20,6 +20,7 @@ import {
   AlertCircle,
   MessageSquare,
 } from "lucide-react";
+import type { Project } from "@/types";
 
 export const siteConfig = {
   name: "Kumbham Ajay",
@@ -82,8 +83,8 @@ export const navItems = [
 // ── Skills (from resume) ──────────────────────────────────────
 export const skills = [
   // Frontend
-  { name: "React.js",           category: "frontend" as const, proficiency: 95 },
-  { name: "Next.js (SSR/SSG)", category: "frontend" as const, proficiency: 90 },
+  { name: "React 19",           category: "frontend" as const, proficiency: 95 },
+  { name: "Next.js 16 (App Router, SSR/SSG)", category: "frontend" as const, proficiency: 90 },
   { name: "TypeScript",         category: "frontend" as const, proficiency: 90 },
   { name: "JavaScript (ES6+)", category: "frontend" as const, proficiency: 95 },
   { name: "HTML5 / CSS3",      category: "frontend" as const, proficiency: 95 },
@@ -109,11 +110,19 @@ export const skills = [
   // Design / UI Libraries
   { name: "Chakra UI",        category: "design" as const, proficiency: 80 },
   { name: "Styled Components", category: "design" as const, proficiency: 75 },
+  { name: "shadcn/ui",        category: "design" as const, proficiency: 75 },
   { name: "Figma",            category: "design" as const, proficiency: 70 },
+
+  // AI & Modern Workflow
+  { name: "AI Coding Agents (Claude Code, Copilot, Cursor)", category: "other" as const, proficiency: 85 },
+  { name: "Prompt Engineering",                category: "other" as const, proficiency: 80 },
+  { name: "LLM API Integration (Claude, OpenAI)", category: "other" as const, proficiency: 70 },
+  { name: "Vercel AI SDK / Streaming UI",      category: "other" as const, proficiency: 65 },
+  { name: "MCP (Model Context Protocol)",      category: "other" as const, proficiency: 60 },
 ];
 
 // ── Projects ──────────────────────────────────────────────────
-export const projects = [
+export const projects: Project[] = [
   {
     id: "1",
     title: "B2B eCommerce Platform",
@@ -122,9 +131,6 @@ export const projects = [
     shortDescription:
       "Enterprise B2B storefront with Next.js, TypeScript & 30+ reusable UI components",
     technologies: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Context API", "REST APIs"],
-    image: "/images/projects/ecommerce.jpg",
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com/kajay-ship-it",
     featured: true,
     category: "fullstack" as const,
   },
@@ -136,9 +142,6 @@ export const projects = [
     shortDescription:
       "Enterprise travel management UI with GraphQL, React.js & WCAG AA accessibility",
     technologies: ["React.js", "TypeScript", "GraphQL", "Apollo Client", "Jest", "React Testing Library"],
-    image: "/images/projects/task-manager.jpg",
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com/kajay-ship-it",
     featured: true,
     category: "web" as const,
   },
@@ -149,9 +152,6 @@ export const projects = [
       "Reusable library of 30+ responsive UI components built with Tailwind CSS, ensuring design consistency, accessibility (WCAG 2.0), and faster feature delivery across multiple enterprise modules.",
     shortDescription: "30+ accessible, reusable UI components documented with Storybook",
     technologies: ["React.js", "TypeScript", "Tailwind CSS", "Storybook", "ESLint"],
-    image: "/images/projects/weather.jpg",
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com/kajay-ship-it",
     featured: false,
     category: "web" as const,
   },
@@ -160,10 +160,8 @@ export const projects = [
     title: "Portfolio — This Site",
     description:
       "Modern, responsive developer portfolio with dark mode, glassmorphism design, Framer Motion animations, and a contact API endpoint.",
-    shortDescription: "Portfolio template with Next.js 14, Framer Motion & glassmorphism UI",
+    shortDescription: "Portfolio template with Next.js 16, React 19, Framer Motion & glassmorphism UI",
     technologies: ["Next.js", "TypeScript", "Framer Motion", "Tailwind CSS"],
-    image: "/images/projects/portfolio.jpg",
-    liveUrl: "https://example.com",
     githubUrl: "https://github.com/kajay-ship-it/portfolio",
     featured: true,
     category: "web" as const,
@@ -175,17 +173,31 @@ export const experiences = [
   {
     id: "1",
     role: "Frontend Developer",
-    company: "Enspirit Technology Services Pvt. Ltd.",
-    period: "February 2025 – Present",
+    company: "Enspirit Technology Services · B2B eCommerce Platform",
+    period: "November 2025 – Present",
     description: [
-      "Built & maintained a scalable B2B eCommerce platform (Next.js, TypeScript, Tailwind CSS, Context API) with SSR/SSG for SEO and sub-100 ms TTFB targets.",
-      "Optimised Core Web Vitals through code-splitting, lazy loading, image optimisation, and bundle analysis — Lighthouse scores above 90.",
-      "Developed 30+ reusable UI components ensuring WCAG 2.0 AA compliance and cross-browser consistency.",
-      "Integrated GraphQL via Apollo Client on the travel platform, cutting over-fetching by ~32% vs. REST.",
-      "Maintained 87%+ unit & integration test coverage with Jest + React Testing Library, reducing regressions by ~28%.",
-      "Led WCAG 2.0 AA accessibility initiative; mentored 2 junior developers on TypeScript and component architecture.",
+      "Developed and maintained a scalable B2B eCommerce platform with Next.js, React.js, TypeScript, Tailwind CSS and Context API, covering product catalog, cart, quotation and order management.",
+      "Optimised performance through code splitting, lazy loading, image and bundle optimisation, achieving Lighthouse scores above 90 and improved Core Web Vitals.",
+      "Built a reusable library of 30+ responsive, WCAG-accessible UI components for faster feature delivery across modules.",
+      "Integrated REST APIs for auth, catalog, pricing, inventory, orders and user management with robust error handling and loading states.",
+      "Improved SEO with SSR, metadata optimisation, semantic HTML and structured routing.",
+      "Collaborated with UI/UX, BAs, backend and QA teams through sprint planning, code reviews and cross-functional delivery.",
     ],
-    technologies: ["React.js", "Next.js", "TypeScript", "GraphQL", "Apollo Client", "Tailwind CSS", "Jest"],
+    technologies: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Context API", "REST APIs"],
+    type: "full-time" as const,
+  },
+  {
+    id: "2",
+    role: "Frontend Developer",
+    company: "Enspirit Technology Services · Business Travel Platform",
+    period: "February 2025 – November 2025",
+    description: [
+      "Built a responsive, accessible React.js + TypeScript UI for a large-scale enterprise travel platform serving global business users.",
+      "Integrated GraphQL via Apollo Client, reducing over-fetching by ~32% vs. the prior REST implementation and speeding up key booking flows.",
+      "Maintained 87%+ unit and integration test coverage with Jest and React Testing Library, cutting QA-reported regressions by ~28%.",
+      "Led the WCAG 2.0 AA accessibility initiative and mentored 2 junior developers on TypeScript and component architecture.",
+    ],
+    technologies: ["React.js", "TypeScript", "GraphQL", "Apollo Client", "Jest", "React Testing Library"],
     type: "full-time" as const,
   },
 ];

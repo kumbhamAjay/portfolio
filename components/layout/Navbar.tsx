@@ -14,6 +14,8 @@ export function Navbar() {
 
   /* Theme */
   useEffect(() => {
+    // Theme lives in localStorage, unreadable during SSR: sync after mount.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMounted(true);
     const saved = localStorage.getItem("theme");
     const prefers = window.matchMedia("(prefers-color-scheme: dark)").matches;

@@ -1,10 +1,10 @@
 # Your Name - Portfolio
 
-A modern, accessible, and performant portfolio website built with Next.js 14, TypeScript, and Tailwind CSS.
+A modern, accessible, and performant portfolio website built with Next.js 16, TypeScript, and Tailwind CSS.
 
 ## Tech Stack
 
-- **Framework**: Next.js 14 (App Router)
+- **Framework**: Next.js 16 (App Router)
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS
 - **Animations**: Framer Motion
@@ -17,7 +17,7 @@ A modern, accessible, and performant portfolio website built with Next.js 14, Ty
 - 🎨 Modern, clean design with dark mode support
 - ♿ Fully accessible (WCAG 2.1 AA compliant)
 - 📱 Responsive design (mobile-first)
-- ⚡ Optimized performance (Next.js 14)
+- ⚡ Optimized performance (Next.js 16)
 - 🌙 Dark/Light theme with system preference detection
 - 📧 Contact form with EmailJS integration
 - 🔍 SEO optimized with meta tags, Open Graph, and sitemap

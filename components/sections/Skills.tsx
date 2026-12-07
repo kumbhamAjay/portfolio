@@ -11,7 +11,7 @@ const categoryConfig = {
   backend:  { label: "Data & APIs" },
   tools:    { label: "Testing & Tooling" },
   design:   { label: "Design Systems" },
-  other:    { label: "Other" },
+  other:    { label: "AI & Modern Workflow" },
 } as const;
 
 const categoryOrder = ["frontend", "backend", "tools", "design", "other"] as const;

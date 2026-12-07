@@ -28,13 +28,8 @@ export function CountUp({
   const start = mode === "mount" || inView;
 
   useEffect(() => {
-    if (!start) return;
-
-    // Respect reduced-motion: land on the figure without the ramp.
-    if (reduced) {
-      setShown(value.toFixed(decimals));
-      return;
-    }
+    // Reduced-motion skips the ramp; render shows the final figure directly.
+    if (!start || reduced) return;
 
     const controls = animate(0, value, {
       duration: 1.5,
@@ -48,7 +43,7 @@ export function CountUp({
 
   return (
     <span ref={ref} className={className}>
-      {shown}
+      {start && reduced ? value.toFixed(decimals) : shown}
       {suffix}
     </span>
   );

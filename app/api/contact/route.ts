@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { siteConfig } from "@/lib/data";
 
 export async function POST(request: NextRequest) {
   try {
@@ -48,7 +49,7 @@ export async function POST(request: NextRequest) {
               from_email: email,
               subject: subject,
               message: message,
-              to_email: "your.email@example.com",
+              to_email: siteConfig.email,
             },
           }),
         });
